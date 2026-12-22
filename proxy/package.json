@@ -1,0 +1,13 @@
+{
+  "name": "snapledger-ai-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serverless Cloudflare Worker proxy for SnapLedger AI Gemini receipt extraction",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}

@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Receipt card silhouette -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M34,26 C34,23.8 35.8,22 38,22 L70,22 C72.2,22 74,23.8 74,26 L74,82 L67,77 L60,82 L54,77 L48,82 L41,77 L34,82 Z" />
+    <!-- Receipt line items -->
+    <path
+        android:fillColor="#0B1320"
+        android:pathData="M43,36 L65,36 L65,40 L43,40 Z" />
+    <path
+        android:fillColor="#0B1320"
+        android:pathData="M43,46 L59,46 L59,50 L43,50 Z" />
+    <!-- Gold sparkle / AI dollar accent -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M62,53 L64.5,58.5 L70,61 L64.5,63.5 L62,69 L59.5,63.5 L54,61 L59.5,58.5 Z" />
+</vector>
